@@ -1,0 +1,16 @@
+const lista = document.createElement("ul");
+const li1 = document.createElement("li");
+li1.textContent = "Elemento 1";
+const li2 = document.createElement("li");
+li2.textContent = "Elemento 2";
+const li3 = document.createElement("li");
+li3.textContent = "Elemento 3";
+lista.appendChild(li1);
+lista.appendChild(li2);
+lista.appendChild(li3);
+document.getElementById("contenedor").appendChild(lista);
+const li4 = document.createElement("li");
+li4.textContent = "Elemento 4 (agregado dinámicamente)";
+lista.appendChild(li4);
+const segundoElemento = lista.children[1];
+lista.removeChild(segundoElemento);
